@@ -20,8 +20,8 @@ CI/CD & Version Control
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kapilsingh09&theme=dark)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kapilsingh09&theme=dark)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=kapilsingh09&theme=dark&hide_border=false)<br/>
-<!-- 
-[![GitHub Streak](https://nirzak-streak-stats.vercel.app?user=kapilsingh09)](https://git.io/streak-stats) -->
+
+[![GitHub Streak](https://nirzak-streak-stats.vercel.app?user=kapilsingh09)](https://git.io/streak-stats) 
 
 ## 🐍 Contribution Visualizations
 
