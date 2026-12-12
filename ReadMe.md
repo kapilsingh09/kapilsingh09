@@ -1,5 +1,4 @@
 Yoie!!! Hello world..👋<br>
-I'm **Mewo**, a CS student at Amrapali University, working towards AI/ML internships.<br>
 I like building full-stack web applications and experimenting with AI/ML models that make software smarter.<br><br>
  
 Tech I know:<br>
@@ -69,9 +68,9 @@ CI/CD & Version Control
  
 ## 🐍 Contribution Visualizations
  
+-->
 ### Snake Animation
 ![Snake animation](https://github.com/kapilsingh09/kapilsingh09/blob/output/github-contribution-grid-snake.svg)
--->
  
 ### 3D Contribution Calendar
 ![3D Contribution](https://github.com/kapilsingh09/kapilsingh09/blob/output/profile-3d-contrib/profile-green-animate.svg)
